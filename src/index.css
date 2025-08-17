@@ -1,0 +1,212 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pakistan Independence Day Design System - Professional Theme */
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 0 0% 98%;
+    --foreground: 140 20% 15%;
+
+    /* Card colors */
+    --card: 0 0% 100%;
+    --card-foreground: 140 20% 15%;
+
+    /* Popover colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 20% 15%;
+
+    /* Pakistan Green Primary */
+    --primary: 140 70% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 140 60% 35%;
+    --primary-dark: 140 80% 20%;
+
+    /* Pakistan White Secondary */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 140 70% 25%;
+
+    /* Muted colors */
+    --muted: 140 10% 90%;
+    --muted-foreground: 140 15% 45%;
+
+    /* Accent - Gold for special elements */
+    --accent: 45 90% 60%;
+    --accent-foreground: 140 70% 25%;
+
+    /* Pakistan Flag Green variants */
+    --pakistan-green: 140 70% 25%;
+    --pakistan-green-light: 140 60% 35%;
+    --pakistan-green-dark: 140 80% 20%;
+    --pakistan-white: 0 0% 98%;
+    --pakistan-gold: 45 90% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--pakistan-green)) 0%, hsl(var(--pakistan-green-light)) 50%, hsl(var(--pakistan-green-dark)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--pakistan-white)) 0%, hsl(var(--muted)) 100%);
+    --gradient-accent: linear-gradient(90deg, hsl(var(--pakistan-gold)) 0%, hsl(45 95% 65%) 100%);
+
+    /* Shadows */
+    --shadow-pakistan: 0 10px 30px -10px hsl(var(--pakistan-green) / 0.3);
+    --shadow-elegant: 0 8px 25px -8px hsl(var(--pakistan-green) / 0.2);
+    --shadow-glow: 0 0 40px hsl(var(--pakistan-gold) / 0.4);
+
+    /* Borders and inputs */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 140 15% 85%;
+    --input: 140 15% 90%;
+    --ring: 140 70% 25%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Pakistan-specific utility classes */
+@layer utilities {
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .bg-gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .shadow-pakistan {
+    box-shadow: var(--shadow-pakistan);
+  }
+  
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .text-pakistan-green {
+    color: hsl(var(--pakistan-green));
+  }
+  
+  .text-pakistan-gold {
+    color: hsl(var(--pakistan-gold));
+  }
+  
+  .border-pakistan-green {
+    border-color: hsl(var(--pakistan-green));
+  }
+}
+
+/* Custom animations for Pakistan theme */
+@layer components {
+  .animate-flag-wave {
+    animation: flag-wave 3s ease-in-out infinite;
+  }
+  
+  .animate-fade-up {
+    animation: fade-up 0.8s ease-out forwards;
+  }
+  
+  .animate-slide-in {
+    animation: slide-in 1s ease-out forwards;
+  }
+}
+
+@keyframes flag-wave {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(1deg) scale(1.02); }
+  50% { transform: rotate(0deg) scale(1); }
+  75% { transform: rotate(-1deg) scale(1.02); }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
